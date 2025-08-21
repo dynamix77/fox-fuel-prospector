@@ -1,0 +1,27 @@
+{
+  "name": "fox-fuel-prospector",
+  "version": "1.0.0",
+  "description": "B2B fuel prospecting application for Fox Fuel",
+  "main": "server.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd backend && npm run dev",
+    "client:dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "test": "jest",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "typecheck": "cd frontend && npm run type-check && cd ../backend && npm run type-check",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": ["fuel", "prospecting", "b2b", "crm", "data-mining"],
+  "author": "Fox Fuel Development Team",
+  "license": "PROPRIETARY",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0"
+  }
+}
